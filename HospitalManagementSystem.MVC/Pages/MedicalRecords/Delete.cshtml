@@ -1,0 +1,17 @@
+﻿@page "{id:int}"
+@model HospitalManagementSystem.UI.Pages.MedicalRecords.DeleteModel
+
+<div class="container py-4">
+
+    <h1>Delete Medical Record</h1>
+
+    <div class="alert alert-danger">
+        Are you sure?
+    </div>
+
+    <form method="post">
+        <button class="btn btn-danger">Delete</button>
+        <a href="/medicalrecords" class="btn btn-secondary">Cancel</a>
+    </form>
+
+</div>

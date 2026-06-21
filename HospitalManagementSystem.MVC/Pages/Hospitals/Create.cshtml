@@ -1,0 +1,31 @@
+﻿@page
+@model HospitalManagementSystem.UI.Pages.Hospitals.CreateModel
+
+<div class="container py-4">
+    <h1>Create Hospital</h1>
+
+    <form method="post" class="row g-3">
+
+        <div class="col-md-6">
+            <input asp-for="Hospital.Name" class="form-control" placeholder="Name" />
+        </div>
+
+        <div class="col-md-6">
+            <input asp-for="Hospital.Address" class="form-control" placeholder="Address" />
+        </div>
+
+        <div class="col-md-6">
+            <input asp-for="Hospital.Phone" class="form-control" placeholder="Phone" />
+        </div>
+
+        <div class="col-md-6">
+            <input asp-for="Hospital.Email" class="form-control" placeholder="Email" />
+        </div>
+
+        <div class="col-12">
+            <button class="btn btn-primary">Create</button>
+            <a href="/hospitals" class="btn btn-secondary">Cancel</a>
+        </div>
+
+    </form>
+</div>

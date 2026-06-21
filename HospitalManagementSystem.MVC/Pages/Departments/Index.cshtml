@@ -1,0 +1,49 @@
+@page
+@model HospitalManagementSystem.UI.Pages.Departments.IndexModel
+
+@{
+    ViewData["Title"] = "Departments";
+}
+
+<div class="container-fluid py-4">
+    <div class="row mb-4">
+        <div class="col-md-8">
+            <h1>Departments</h1>
+        </div>
+        <div class="col-md-4 text-end">
+            <a href="/departments/create" class="btn btn-primary">Add New Department</a>
+        </div>
+    </div>
+
+    @if (Model.Departments.Count == 0)
+    {
+        <div class="alert alert-info">
+            No departments found.
+        </div>
+    }
+    else
+    {
+        <div class="row">
+            @foreach (var dept in Model.Departments)
+            {
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">@dept.Name</h5>
+                            <p class="card-text">@dept.Description</p>
+                            <p><strong>Doctors:</strong> @dept.DoctorCount</p>
+                            <p><strong>Location:</strong> @dept.Location</p>
+                            <div class="btn-group" role="group">
+                                <a href="/departments/details/@dept.Id" class="btn btn-info btn-sm">View</a>
+                                <a href="/departments/edit/@dept.Id" class="btn btn-warning btn-sm">Edit</a>
+                                <a href="/departments/delete/@dept.Id" class="btn btn-danger btn-sm">Delete</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">

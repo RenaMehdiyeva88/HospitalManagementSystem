@@ -1,0 +1,14 @@
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\bin\Debug\net8.0\HospitalManagementSystem.DAL.deps.json
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\bin\Debug\net8.0\HospitalManagementSystem.DAL.runtimeconfig.json
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\bin\Debug\net8.0\HospitalManagementSystem.DAL.dll
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\bin\Debug\net8.0\HospitalManagementSystem.DAL.pdb
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\obj\Debug\net8.0\HospitalManagementSystem.DAL.csproj.AssemblyReference.cache
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\obj\Debug\net8.0\HospitalManagementSystem.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\obj\Debug\net8.0\HospitalManagementSystem.DAL.AssemblyInfoInputs.cache
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\obj\Debug\net8.0\HospitalManagementSystem.DAL.AssemblyInfo.cs
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\obj\Debug\net8.0\HospitalManagementSystem.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\obj\Debug\net8.0\HospitalManagementSystem.DAL.dll
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\obj\Debug\net8.0\refint\HospitalManagementSystem.DAL.dll
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\obj\Debug\net8.0\HospitalManagementSystem.DAL.pdb
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\obj\Debug\net8.0\HospitalManagementSystem.DAL.genruntimeconfig.cache
+C:\Users\Emil\source\repos\HospitalManagementSystem\HospitalManagementSystem.DAL\obj\Debug\net8.0\ref\HospitalManagementSystem.DAL.dll

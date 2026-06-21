@@ -1,0 +1,54 @@
+﻿@page
+@model HospitalManagementSystem.UI.Pages.Hospitals.IndexModel
+
+@{
+    ViewData["Title"] = "Hospitals";
+}
+
+<div class="container-fluid py-4">
+    <div class="row mb-4">
+        <div class="col-md-8">
+            <h1>Hospitals</h1>
+        </div>
+        <div class="col-md-4 text-end">
+            <a href="/hospitals/create" class="btn btn-primary">Add New Hospital</a>
+        </div>
+    </div>
+
+    @if (Model.Hospitals.Count == 0)
+    {
+        <div class="alert alert-info">No hospitals found.</div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Name</th>
+                        <th>Address</th>
+                        <th>Phone</th>
+                        <th>Email</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var h in Model.Hospitals)
+                    {
+                        <tr>
+                            <td>@h.Name</td>
+                            <td>@h.Address</td>
+                            <td>@h.Phone</td>
+                            <td>@h.Email</td>
+                            <td>
+                                <a href="/hospitals/details/@h.Id" class="btn btn-sm btn-info">View</a>
+                                <a href="/hospitals/edit/@h.Id" class="btn btn-sm btn-warning">Edit</a>
+                                <a href="/hospitals/delete/@h.Id" class="btn btn-sm btn-danger">Delete</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

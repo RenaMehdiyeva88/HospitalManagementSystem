@@ -1,0 +1,48 @@
+@page "{id:int}"
+@model HospitalManagementSystem.UI.Pages.Departments.EditModel
+
+@{
+    ViewData["Title"] = "Edit Department";
+}
+
+<div class="container-fluid py-4">
+    <div class="row mb-4">
+        <div class="col-md-8">
+            <h1>Edit Department</h1>
+        </div>
+        <div class="col-md-4 text-end">
+            <a href="/departments" class="btn btn-secondary">Back</a>
+        </div>
+    </div>
+
+    <form method="post" class="row g-3">
+        <div class="col-md-12">
+            <label for="Name" class="form-label">Department Name</label>
+            <input type="text" asp-for="Department.Name" class="form-control" required />
+            <span asp-validation-for="Department.Name" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-12">
+            <label for="Description" class="form-label">Description</label>
+            <textarea asp-for="Department.Description" class="form-control" rows="3" required></textarea>
+            <span asp-validation-for="Department.Description" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-12">
+            <label for="Location" class="form-label">Location</label>
+            <input type="text" asp-for="Department.Location" class="form-control" required />
+            <span asp-validation-for="Department.Location" class="text-danger"></span>
+        </div>
+
+        <div class="col-12">
+            <button type="submit" class="btn btn-primary">Update Department</button>
+            <a href="/departments" class="btn btn-secondary">Cancel</a>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

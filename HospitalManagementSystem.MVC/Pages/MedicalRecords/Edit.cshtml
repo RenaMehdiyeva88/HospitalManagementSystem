@@ -1,0 +1,31 @@
+﻿@page "{id:int}"
+@model HospitalManagementSystem.UI.Pages.MedicalRecords.EditModel
+
+<div class="container py-4">
+
+    <h1>Edit Medical Record</h1>
+
+    <form method="post" class="row g-3">
+
+        <input type="hidden" asp-for="Record.Id" />
+
+        <div class="col-md-6">
+            <input asp-for="Record.Diagnosis" class="form-control" />
+        </div>
+
+        <div class="col-md-6">
+            <input asp-for="Record.Treatment" class="form-control" />
+        </div>
+
+        <div class="col-md-6">
+            <input asp-for="Record.Status" class="form-control" />
+        </div>
+
+        <div class="col-12">
+            <button class="btn btn-primary">Update</button>
+            <a href="/medicalrecords" class="btn btn-secondary">Cancel</a>
+        </div>
+
+    </form>
+
+</div>

@@ -1,0 +1,80 @@
+@page
+@model HospitalManagementSystem.UI.Pages.IndexModel
+
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="container-fluid py-5">
+    <div class="row align-items-center">
+        <div class="col-md-8">
+            <h1 class="display-4">Hospital Management System</h1>
+            <p class="lead">Efficiently manage patients, doctors, appointments, departments, hospitals, and medical records.</p>
+            <p>Welcome to our comprehensive hospital management solution designed to streamline healthcare operations and improve patient care coordination.</p>
+        </div>
+        <div class="col-md-4">
+            <img src="https://via.placeholder.com/400x300?text=Hospital" class="img-fluid rounded" alt="Hospital" />
+        </div>
+    </div>
+</div>
+
+<div class="container py-5">
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Patients</h5>
+                    <p class="card-text">Manage patient records and medical history</p>
+                    <a href="/patients" class="btn btn-primary">View Patients</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Doctors</h5>
+                    <p class="card-text">View and manage doctor profiles</p>
+                    <a href="/doctors" class="btn btn-primary">View Doctors</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Appointments</h5>
+                    <p class="card-text">Schedule and manage appointments</p>
+                    <a href="/appointments" class="btn btn-primary">View Appointments</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Departments</h5>
+                    <p class="card-text">Manage hospital departments</p>
+                    <a href="/departments" class="btn btn-primary">View Departments</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Hospitals</h5>
+                    <p class="card-text">Manage hospital information and locations</p>
+                    <a href="/hospitals" class="btn btn-primary">View Hospitals</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Medical Records</h5>
+                    <p class="card-text">View and manage patient medical records</p>
+                    <a href="/medicalrecords" class="btn btn-primary">View Medical Records</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">

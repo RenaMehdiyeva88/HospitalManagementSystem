@@ -1,0 +1,40 @@
+﻿@page
+@model HospitalManagementSystem.UI.Pages.MedicalRecords.IndexModel
+
+<div class="container py-4">
+
+    <div class="d-flex justify-content-between mb-3">
+        <h1>Medical Records</h1>
+        <a href="/medicalrecords/create" class="btn btn-primary">Add New</a>
+    </div>
+
+    <table class="table table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>Patient</th>
+                <th>Doctor</th>
+                <th>Diagnosis</th>
+                <th>Treatment</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var r in Model.Records)
+            {
+                <tr>
+                    <td>@r.PatientName</td>
+                    <td>@r.DoctorName</td>
+                    <td>@r.Diagnosis</td>
+                    <td>@r.Treatment</td>
+                    <td>
+                        <a href="/medicalrecords/details/@r.Id" class="btn btn-info btn-sm">View</a>
+                        <a href="/medicalrecords/edit/@r.Id" class="btn btn-warning btn-sm">Edit</a>
+                        <a href="/medicalrecords/delete/@r.Id" class="btn btn-danger btn-sm">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+</div>

@@ -1,0 +1,13 @@
+﻿@page "{id:int}"
+@model HospitalManagementSystem.UI.Pages.MedicalRecords.DetailsModel
+
+<div class="container py-4">
+
+    <h1>Medical Record</h1>
+
+    <p><b>Patient:</b> @Model.Record.PatientName</p>
+    <p><b>Doctor:</b> @Model.Record.DoctorName</p>
+    <p><b>Diagnosis:</b> @Model.Record.Diagnosis</p>
+    <p><b>Treatment:</b> @Model.Record.Treatment</p>
+
+</div>

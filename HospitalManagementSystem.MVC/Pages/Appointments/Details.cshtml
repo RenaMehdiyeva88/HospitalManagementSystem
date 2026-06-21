@@ -1,0 +1,56 @@
+@page "{id:int}"
+@model HospitalManagementSystem.UI.Pages.Appointments.DetailsModel
+
+@{
+    ViewData["Title"] = "Appointment Details";
+}
+
+<div class="container-fluid py-4">
+    <div class="row mb-4">
+        <div class="col-md-8">
+            <h1>Appointment Details</h1>
+        </div>
+        <div class="col-md-4 text-end">
+            <a href="/appointments/edit/@Model.Appointment.Id" class="btn btn-warning">Edit</a>
+            <a href="/appointments" class="btn btn-secondary">Back</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <h5 class="card-title">Patient Information</h5>
+                    <p><strong>Patient:</strong> @Model.Appointment.PatientName</p>
+                    <p><strong>Doctor:</strong> @Model.Appointment.DoctorName</p>
+                    <p><strong>Department:</strong> @Model.Appointment.DepartmentName</p>
+                </div>
+                <div class="col-md-6">
+                    <h5 class="card-title">Appointment Details</h5>
+                    <p><strong>Date:</strong> @Model.Appointment.AppointmentDate.ToString("yyyy-MM-dd")</p>
+                    <p><strong>Time:</strong> @Model.Appointment.AppointmentTime.ToString(@"hh\:mm")</p>
+                    <p><strong>Status:</strong> <span class="badge bg-@(Model.Appointment.Status == "Completed" ? "success" : Model.Appointment.Status == "Cancelled" ? "danger" : "warning")">@Model.Appointment.Status</span></p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-12">
+                    <h5>Reason for Visit</h5>
+                    <p>@Model.Appointment.Reason</p>
+                </div>
+            </div>
+
+            @if (!string.IsNullOrEmpty(Model.Appointment.Notes))
+            {
+                <div class="row mt-3">
+                    <div class="col-md-12">
+                        <h5>Notes</h5>
+                        <p>@Model.Appointment.Notes</p>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">

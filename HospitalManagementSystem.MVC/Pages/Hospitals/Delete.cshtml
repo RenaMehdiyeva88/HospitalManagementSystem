@@ -1,0 +1,24 @@
+﻿@page "{id:int}"
+@model HospitalManagementSystem.UI.Pages.Hospitals.DeleteModel
+
+<div class="container py-4">
+
+    <h1>Delete Hospital</h1>
+
+    <div class="alert alert-warning">
+        Are you sure you want to delete this hospital?
+    </div>
+
+    <div class="card mb-3">
+        <div class="card-body">
+            <p><b>Name:</b> @Model.Hospital.Name</p>
+            <p><b>Address:</b> @Model.Hospital.Address</p>
+        </div>
+    </div>
+
+    <form method="post">
+        <button class="btn btn-danger">Delete</button>
+        <a href="/hospitals" class="btn btn-secondary">Cancel</a>
+    </form>
+
+</div>

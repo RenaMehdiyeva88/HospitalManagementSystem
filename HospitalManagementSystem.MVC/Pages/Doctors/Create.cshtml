@@ -1,0 +1,78 @@
+@page
+@model HospitalManagementSystem.UI.Pages.Doctors.CreateModel
+
+@{
+    ViewData["Title"] = "Create Doctor";
+}
+
+<div class="container-fluid py-4">
+    <div class="row mb-4">
+        <div class="col-md-8">
+            <h1>Add New Doctor</h1>
+        </div>
+        <div class="col-md-4 text-end">
+            <a href="/doctors" class="btn btn-secondary">Back</a>
+        </div>
+    </div>
+
+    <form method="post" class="row g-3">
+        <div class="col-md-6">
+            <label for="FirstName" class="form-label">First Name</label>
+            <input type="text" asp-for="Doctor.FirstName" class="form-control" required />
+            <span asp-validation-for="Doctor.FirstName" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-6">
+            <label for="LastName" class="form-label">Last Name</label>
+            <input type="text" asp-for="Doctor.LastName" class="form-control" required />
+            <span asp-validation-for="Doctor.LastName" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-6">
+            <label for="Email" class="form-label">Email</label>
+            <input type="email" asp-for="Doctor.Email" class="form-control" required />
+            <span asp-validation-for="Doctor.Email" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-6">
+            <label for="Phone" class="form-label">Phone</label>
+            <input type="tel" asp-for="Doctor.Phone" class="form-control" required />
+            <span asp-validation-for="Doctor.Phone" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-6">
+            <label for="Specialization" class="form-label">Specialization</label>
+            <input type="text" asp-for="Doctor.Specialization" class="form-control" required />
+            <span asp-validation-for="Doctor.Specialization" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-6">
+            <label for="LicenseNumber" class="form-label">License Number</label>
+            <input type="text" asp-for="Doctor.LicenseNumber" class="form-control" required />
+            <span asp-validation-for="Doctor.LicenseNumber" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-12">
+            <label for="DepartmentId" class="form-label">Department</label>
+            <select asp-for="Doctor.DepartmentId" class="form-select" required>
+                <option value="">Select Department</option>
+                @foreach (var dept in Model.Departments)
+                {
+                    <option value="@dept.Id">@dept.Name</option>
+                }
+            </select>
+            <span asp-validation-for="Doctor.DepartmentId" class="text-danger"></span>
+        </div>
+
+        <div class="col-12">
+            <button type="submit" class="btn btn-primary">Create Doctor</button>
+            <a href="/doctors" class="btn btn-secondary">Cancel</a>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

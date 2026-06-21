@@ -1,0 +1,73 @@
+@page
+@model HospitalManagementSystem.UI.Pages.Doctors.IndexModel
+
+@{
+    ViewData["Title"] = "Doctors";
+}
+
+<div class="container-fluid py-4">
+    <div class="row mb-4">
+        <div class="col-md-8">
+            <h1>Doctors</h1>
+        </div>
+        <div class="col-md-4 text-end">
+            <a href="/doctors/create" class="btn btn-primary">Add New Doctor</a>
+        </div>
+    </div>
+
+    <form method="get" class="mb-4">
+        <div class="input-group">
+            <input type="text" name="searchTerm" class="form-control" placeholder="Search by name or specialization..." value="@Model.SearchTerm" />
+            <button class="btn btn-outline-secondary" type="submit">Search</button>
+            @if (!string.IsNullOrEmpty(Model.SearchTerm))
+            {
+                <a href="/doctors" class="btn btn-outline-secondary">Clear</a>
+            }
+        </div>
+    </form>
+
+    @if (Model.Doctors.Count == 0)
+    {
+        <div class="alert alert-info">
+            No doctors found.
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Specialization</th>
+                        <th>Department</th>
+                        <th>License #</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var doctor in Model.Doctors)
+                    {
+                        <tr>
+                            <td>@doctor.FullName</td>
+                            <td>@doctor.Email</td>
+                            <td>@doctor.Phone</td>
+                            <td>@doctor.Specialization</td>
+                            <td>@doctor.DepartmentName</td>
+                            <td>@doctor.LicenseNumber</td>
+                            <td>
+                                <a href="/doctors/details/@doctor.Id" class="btn btn-sm btn-info">View</a>
+                                <a href="/doctors/edit/@doctor.Id" class="btn btn-sm btn-warning">Edit</a>
+                                <a href="/doctors/delete/@doctor.Id" class="btn btn-sm btn-danger">Delete</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
